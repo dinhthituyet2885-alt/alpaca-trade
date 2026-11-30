@@ -74,3 +74,5 @@ desktop.ini
 *.bat
 *.cfg
 *.ps1
+# Downloaded ML models
+models/
