@@ -1,0 +1,3 @@
+
+class TradingSignal:
+    pass

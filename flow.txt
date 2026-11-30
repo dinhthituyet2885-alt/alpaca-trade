@@ -1,0 +1,23 @@
+Architechture
+Config -> Trading Bot -> Data Manager   ->log
+                       -> Order Manager 
+                      -> ...
+
+Signal -> Strategy -> MAStrategy
+                   -> RSA Strategy
+
+
+Flow
+1. Initialize ALPACA
+2. Startup Component
+3. Run cycle()
+    3.1 Loop symbols
+    3.2 Retrieval Historical Data
+    3.3 Generate Signal
+    3.4 Filter Signal by Confidence
+    3.5 Order by position and Risk Management.
+    3.6 Logging and Monitoring
+4. Get check Profit 
+
+
+Update 3.2 => A outside program for find out Stock in full data, liquidation high, Votality ok, Correlation not high. 
