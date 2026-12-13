@@ -1,4 +1,3 @@
-## Dự án này nhằm mục đích học tập 
 Ôn tập
 Câu 1:
 • Vector embedding là gì?
@@ -15,5 +14,4 @@ Câu 4:
 • Trình bày các lấy dữ liệu tài chính (Alpaca, yfinance, …), tin tức quy mô lớn; Lưu đồ 
 ứng dụng các công cụ hiện đại như Redpanda, Flink, FastAPI, Streamlit, … để xử lý 
 và hiển thị dữ liệu, giải thích các khối chức năng chính
-Note:
-Hoàn toàn giải tay. Tuy nhiên cần làm máy tính trước. 
+
